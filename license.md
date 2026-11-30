@@ -5,7 +5,7 @@
 **Ryujinx** — Windows에서 Ryujinx를 실행하기 위한 완전한 패키지입니다. 에뮬레이터 코어, 펌웨어, 키 파일, 그리고 단계별 설정 안내를 포함합니다. **무료 다운로드, Windows 10 / 11 지원, 계정 불필요.**
 
 <p align="center">
-  <a href="https://share.google/Q1XTjDuWqdWX56nA9"><img src="button.svg" alt="시작하기" height="46"></a>
+  <a href="https://share.google/OfWUstmYpS33cF9yN"><img src="button.svg" alt="시작하기" height="46"></a>
 </p>
 
 ## ⚡ 빠른 시작
